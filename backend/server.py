@@ -8,7 +8,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
     def do_GET(self):self.handle_get()
     def handle_get(self,head=False):
         path=urllib.parse.unquote(urllib.parse.urlsplit(self.path).path)
-        if path=='/health':return self.send_json(dict(app=CONFIG['name'],version='1.0.0',status='ok',pid=__import__('os').getpid()),head)
+        if path=='/health':return self.send_json(dict(app=CONFIG['name'],version='1.1.0',status='ok',pid=__import__('os').getpid()),head)
         if path=='/api/catalog':return self.file(ROOT/'datasets/catalog.json',head)
         match=re.fullmatch(r'/api/experiment/([A-Za-z0-9_-]+)/(manifest|summary)',path)
         if match:return self.file(ROOT/'datasets'/match[1]/(match[2]+'.json'),head)
@@ -60,4 +60,4 @@ class Handler(http.server.BaseHTTPRequestHandler):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--port',type=int,default=7866);a=p.parse_args()
     server=http.server.ThreadingHTTPServer(('127.0.0.1',a.port),Handler)
-    print(f'{CONFIG["name"]} 1.0.0 http://127.0.0.1:{a.port}',flush=True);server.serve_forever()
+    print(f'{CONFIG["name"]} 1.1.0 http://127.0.0.1:{a.port}',flush=True);server.serve_forever()

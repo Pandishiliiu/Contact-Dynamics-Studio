@@ -1,7 +1,7 @@
 {
   "app": "DexManip Contact Dynamics Studio",
-  "version": "1.0.0",
-  "feature_release": "Live Instrumentation",
+  "version": "1.1.0",
+  "feature_release": "Phase and Residual Integration",
   "sample_rates": {
     "physics_hz": 120,
     "control_hz": 60
@@ -45,7 +45,10 @@
     "data_validation": "PASS",
     "browser_fk_max_error_mm": 0.0009405834125203746,
     "instrumentation_layout_tests": 74,
-    "signed_area_checks": 11
+    "signed_area_checks": 11,
+    "phase_contact_cpu_tests": 77,
+    "residual_provider_cpu_tests": 18,
+    "integration_browser_tests": 24
   },
   "modes": [
     "Live Scope",
@@ -54,15 +57,19 @@
     "Mixed Instruments"
   ],
   "scientific_limitations": [
-    "Recorded Simulation — Replay; no running physical simulation",
-    "Official FR3 Actor and live skill backend remain Pending Integration; scientific integration remains PARTIAL",
-    "Team reference uses same-run video because complete joint trajectories are unavailable",
-    "Contact sensors are labelled Distal Channels; separate full-hand point-load channel includes proximal contact",
-    "Display ranges are adjustable UI ranges and do not change scoring"
+    "Recorded Simulation — Replay",
+    "Initialized Actor forward and bounded probe verified; matching trained checkpoint not supplied",
+    "Resident staged live skill backend not supplied",
+    "PhysX contact-point torque proxy, not tactile taxel readings",
+    "Motion fusion is offline state-assisted and still can produce false candidates"
   ],
   "timeline_alignment": {
     "method": "Shared CSS grid; stage axis equals native thumb-center travel; timestamp-proportional segment offsets",
     "checks": 24,
     "max_boundary_error_px": 0.01482068508721568
-  }
+  },
+  "team_prs": [
+    "https://github.com/Hengos11/DexManip/pull/16",
+    "https://github.com/Hengos11/DexManip/pull/17"
+  ]
 }

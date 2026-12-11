@@ -1,4 +1,4 @@
-# Contact Dynamics Studio
+# Contact Dynamics Studio 1.1.0
 
 双 FR3 / Wave 手的接触动力学分析与历史实验回放界面。同步展示真实关节轨迹、接触力、插入几何、数据有效性与下游诊断门控。
 
@@ -87,6 +87,27 @@ npm run test:browser
 
 ## 科学解释边界
 
-正式 FR3 Actor 与实时 Harness 技能后端仍为 Pending Integration；原工程集成状态保持 PARTIAL。团队参考若没有完整关节轨迹，仅使用同源录像，不借用其他实验运动。E2 的接触阶段假阳性与几何失败真值分别展示。显示量程与颜色不改变实验判据。
+已实际验证17维初始化 Actor 前向；正式训练checkpoint与可驻留实时 Harness 技能后端尚未提供。团队参考若没有完整关节轨迹，仅使用同源录像，不借用其他实验运动。E2 的接触阶段假阳性与几何失败真值分别展示。显示量程与颜色不改变实验判据。
 
 第三方依赖及来源说明见 [NOTICE.md](NOTICE.md)。原始数据、模型及其许可由各来源独立管理。
+
+## 1.1.0 · Phase / RL Integration
+
+新增 **Contact Phase**、**RL Response**、**Contact-to-Action** 三个 Analysis 工作区。四层阶段时间条共用原有播放游标：Controller、PHASE Offline、Causal Contact、Motion-assisted。论文默认0.3秒/CV<0.1；工程默认0.2秒/CV<0.2。切换来源、方法及参数仅重算交互分析，不覆盖冻结结论。离线全局峰值与因果模式明确分开，缺测不补零。
+
+Hand–Peg 为PhysX接触点代理，不声称读取Wave tactile taxel。法向/摩擦两类接触点分别求和；力矩复算最大误差3.43e-8 Nm。E2论文离线边界为21.000秒（Hand–Peg）/21.825秒（Peg–Socket），E1/E3无论文默认边界；原E2因果假阳性20.958秒仍可见。运动辅助来自离线状态，不将评分位姿输入Actor。
+
+R0/R1/R2/R3均完成1440控制步并成功。R0复现零残差基线；R1实际调用原PR15 ResiPPolicy前向173次，14次含非零接触力，初始化策略输出零；R2受控probe峰值偏移0.105 mm；R3对8次非零请求禁止新增量并保持偏移，峰值0.065 mm。probe不是训练策略。详见 [残差结果](reports/residual_validation.json) 与 [新界面验收](reports/integration_acceptance.json)。
+
+Actor保持17维：相对关键点12、Socket对Peg世界接触合力3、已应用偏移2。导入器分别保留法向/摩擦/完整合力。信息流节点显示源采样、输入、前向调用、请求/门控动作和七关节修正；动作后物理响应须到实际采样时刻才显示。失效仪表不会将padding零画成真实卸载。左腕箭头按100倍视觉显示，数值仍为实际mm。
+
+公开仓库只含通用导入/界面逻辑与允许公开的派生展示，不含PR15私有实现、权重、模型和原始记录。本地授权数据构建通过核心接口工具生成 `reports/phase_analysis.json`；格式见[数据约定](docs/DATA_CONTRACT.md)。
+
+- [核心接触/阶段 PR #16](https://github.com/Hengos11/DexManip/pull/16)
+- [PR15依赖的联调 PR #17](https://github.com/Hengos11/DexManip/pull/17)
+- [Contact Phase](screenshots/21_Contact_Phase.png)
+- [RL Response](screenshots/22_RL_Response.png)
+- [Contact-to-Action](screenshots/23_Contact_to_Action.png)
+- [Residual validity](screenshots/24_Residual_Validity.png)
+
+新增CPU检查77项、provider/bridge检查18项、新界面24项，以及原有38项界面回归通过。验收使用本地授权数据，新克隆不会附带这些原始数据。

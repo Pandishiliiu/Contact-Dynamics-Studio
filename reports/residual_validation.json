@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "runs": [
+    {
+      "run_id": "R0_zero_contact_v2",
+      "controls": 1440,
+      "physics_samples": 2880,
+      "success": true,
+      "actual_policy_forwards": 0,
+      "nonzero_actor_force_inputs": 0,
+      "nonzero_requests": 0,
+      "nonzero_requests_blocked": 0,
+      "max_applied_offset_mm": 0.0,
+      "max_joint_correction_rad": 0.0,
+      "status": "PASS"
+    },
+    {
+      "run_id": "R1_resip_contact",
+      "controls": 1440,
+      "physics_samples": 2880,
+      "success": true,
+      "actual_policy_forwards": 173,
+      "nonzero_actor_force_inputs": 14,
+      "nonzero_requests": 0,
+      "nonzero_requests_blocked": 0,
+      "max_applied_offset_mm": 0.0,
+      "max_joint_correction_rad": 0.0,
+      "status": "PASS"
+    },
+    {
+      "run_id": "R2_probe_contact",
+      "controls": 1440,
+      "physics_samples": 2880,
+      "success": true,
+      "actual_policy_forwards": 0,
+      "nonzero_actor_force_inputs": 0,
+      "nonzero_requests": 21,
+      "nonzero_requests_blocked": 0,
+      "max_applied_offset_mm": 0.10500000000000001,
+      "max_joint_correction_rad": 0.0005269613721334832,
+      "status": "PASS"
+    },
+    {
+      "run_id": "R3_fault_contact",
+      "controls": 1440,
+      "physics_samples": 2880,
+      "success": true,
+      "actual_policy_forwards": 0,
+      "nonzero_actor_force_inputs": 0,
+      "nonzero_requests": 21,
+      "nonzero_requests_blocked": 8,
+      "max_applied_offset_mm": 0.065,
+      "max_joint_correction_rad": 0.00032614446367085215,
+      "status": "PASS"
+    }
+  ],
+  "matching_trained_checkpoint": "not supplied; no residual checkpoint in fetched PR15 tree"
+}

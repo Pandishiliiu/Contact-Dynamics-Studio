@@ -18,12 +18,13 @@ export const CHANNELS=[
  {id:'orientation',name:'Orientation Error',unit:'deg',range:[0,5],field:'axis_error_deg'},
  {id:'position',name:'Lateral Position Error',unit:'mm',range:[0,8],field:'lateral_error_mm'},
  ...['Right','Left'].flatMap((side,pair)=>['Thumb','Index','Middle','Ring','Pinky'].map((finger,j)=>({id:`finger${pair}_${j}`,name:`${side} ${finger} · distal`,unit:'N',range:[0,10],pair,finger:j}))),
+ ...[{id:'actorfz',name:'Actor Input Fz',unit:'N',range:[-2,2],field:'actor_fz',validField:'actor_input_valid'}, {id:'actionx',name:'Residual Request X',unit:'norm',range:[-1,1],field:'residual_ax'}, {id:'actiony',name:'Residual Request Y',unit:'norm',range:[-1,1],field:'residual_ay'}, {id:'offsetx',name:'Applied Wrist X',unit:'mm',range:[-1,1],field:'residual_x_mm'}, {id:'offsety',name:'Applied Wrist Y',unit:'mm',range:[-1,1],field:'residual_y_mm'}],
  {id:'unconfigured',name:'Peg / Socket · slot 4 (N/A)',unit:'N',range:[0,20],pair:2,finger:4}
 ];
 const byId=id=>CHANNELS.find(c=>c.id===id);
 function valueState(c,contact,row,event,point){
  const scalar=(value,valid=true,age=0)=>({value:Number.isFinite(value)&&valid?value:null,status:valid&&Number.isFinite(value)?'VALID':'INVALID',age});
- if(c.field){if(!row)return {value:null,status:'N/A',age:null};return scalar(row[c.field],row[c.field]!=null)}
+ if(c.field){if(!row)return {value:null,status:'N/A',age:null};if(c.validField&&row[c.validField]===false)return {value:null,status:row.actor_input_age_s>.1+1e-8?'STALE':'INVALID',age:row.actor_input_age_s};if(row[c.field]==null)return {value:null,status:'N/A',age:null};return scalar(row[c.field])}
  if(c.id==='fullhand'){if(point?.valid){let sum=0;for(let p of point.pairs)if(p.pair_kind==='peg_hand')for(let key of ['normal_forces_world_N','friction_forces_world_N'])for(let f of p[key]??[])sum+=Math.hypot(...f);return scalar(sum)}return {value:null,status:'INVALID',age:null}}
  if(c.id==='support')return point?.valid?scalar(point.socket_force[2]):{value:null,status:'INVALID',age:null};
  if(c.id==='torque')return scalar(event?.torque_norm,event?.torque_norm!=null);

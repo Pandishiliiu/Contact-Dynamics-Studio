@@ -1,4 +1,5 @@
-# Offline asset export and data validation dependencies. Runtime server uses the standard library.
+# Offline import/export dependencies. Runtime server uses the standard library.
 numpy==1.26.4
 scipy==1.15.3
 trimesh==4.5.1
+matplotlib==3.10.3

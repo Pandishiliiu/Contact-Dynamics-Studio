@@ -24,7 +24,7 @@
     {
       "name": "2x playback is independent of sample rate",
       "status": "PASS",
-      "advance_s": 2.162199999988089
+      "advance_s": 2.1532000000000053
     },
     {
       "name": "Exact physical-step seek",
@@ -204,6 +204,6 @@
   "failed": [],
   "external": [],
   "tested_url": "http://127.0.0.1:7866/",
-  "date": "2026-12-11T16:54:50.202Z",
+  "date": "2026-12-11T17:56:42.806Z",
   "status": "PASS"
 }

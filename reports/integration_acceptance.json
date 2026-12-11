@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "PHASE paper default Hand-Peg boundary from actual points",
+      "status": "PASS"
+    },
+    {
+      "name": "Independent socket paper boundary",
+      "status": "PASS"
+    },
+    {
+      "name": "Causal event is absent before confirmation",
+      "status": "PASS"
+    },
+    {
+      "name": "Original E2 false positive retained at actual confirmation",
+      "status": "PASS"
+    },
+    {
+      "name": "Negative progress becomes withdrawal rather than insertion",
+      "status": "PASS"
+    },
+    {
+      "name": "Exploratory parameters recompute without seeking",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore frozen paper defaults",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV exports actual run and method",
+      "status": "PASS"
+    },
+    {
+      "name": "Live torque scope has no future samples",
+      "status": "PASS"
+    },
+    {
+      "name": "Rewind clears future phase labels and torque",
+      "status": "PASS"
+    },
+    {
+      "name": "Phase and robot pause at same shared time",
+      "status": "PASS"
+    },
+    {
+      "name": "All phase tracks align at 1920",
+      "status": "PASS"
+    },
+    {
+      "name": "All phase tracks align at 1366",
+      "status": "PASS"
+    },
+    {
+      "name": "R0_Zero_Baseline uses same-run residual/robot trajectory",
+      "status": "PASS"
+    },
+    {
+      "name": "R1_ResiP_Initialized uses same-run residual/robot trajectory",
+      "status": "PASS"
+    },
+    {
+      "name": "R2_Bounded_Probe uses same-run residual/robot trajectory",
+      "status": "PASS"
+    },
+    {
+      "name": "R3_Validity_Aware uses same-run residual/robot trajectory",
+      "status": "PASS"
+    },
+    {
+      "name": "Contact-to-Action nodes expose actual synchronized tensor",
+      "status": "PASS"
+    },
+    {
+      "name": "Physical response is withheld before its acquisition time",
+      "status": "PASS"
+    },
+    {
+      "name": "Actor input gauge distinguishes invalid padding from zero force",
+      "status": "PASS"
+    },
+    {
+      "name": "Actor input gauge explicitly indicates stale data",
+      "status": "PASS"
+    },
+    {
+      "name": "Actor gauge recovers actual valid input",
+      "status": "PASS"
+    },
+    {
+      "name": "Offline frontend resources",
+      "status": "PASS"
+    },
+    {
+      "name": "No JavaScript errors",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "residual_runs": [
+    "R0_Zero_Baseline",
+    "R1_ResiP_Initialized",
+    "R2_Bounded_Probe",
+    "R3_Validity_Aware"
+  ]
+}

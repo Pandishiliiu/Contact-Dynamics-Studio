@@ -5,7 +5,7 @@ from common import *
 from export_trajectory import validate_fk
 
 RUN_IDS={'E1_nominal':'E1_nominal_attempt2','E2_withdrawal_failure':'E2_upward_failure','E3_sensor_fault':'E3_missing_stale'}
-DISPLAY={'E1_nominal':'E1 — Nominal Insertion','E2_withdrawal_failure':'E2 — Withdrawal Failure','E3_sensor_fault':'E3 — Sensor Fault Injection'}
+DISPLAY={'R0_Zero_Baseline':'R0 — Zero Baseline','R1_ResiP_Initialized':'R1 — ResiP Initialized','R2_Bounded_Probe':'R2 — Bounded Probe','R3_Validity_Aware':'R3 — Validity-aware Probe','E1_nominal':'E1 — Nominal Insertion','E2_withdrawal_failure':'E2 — Withdrawal Failure','E3_sensor_fault':'E3 — Sensor Fault Injection'}
 ALIASES={'E1_nominal':'success','E2_withdrawal_failure':'failure','E3_sensor_fault':'fault'}
 
 def validate_sequence(rows,run,episode):
@@ -74,6 +74,32 @@ def independent(ident,run=None):
     harness_path=REVIEW/'evidence'/(run+'_aligned_decisions.json')
     payload=dict(manifest=manifest,timeline=aligned,joints=trajectory,objects=objects,contact=contacts,events=events,
         consumers=consumers,points=sparse,summary=summary,harness=read(harness_path) if harness_path.exists() else [],fk_validation=fk_checks)
+    rl_path=folder/'rl_consumer_records.jsonl'
+    if rl_path.exists():
+        records=read(rl_path)
+        for record in records:
+            step=record.get('observation_physics_step')
+            if step and 0<step<=len(points):
+                source_point=points[step-1]
+                normal=np.zeros(3);friction=np.zeros(3)
+                for point in source_point['pairs']:
+                    if point['pair_kind']=='peg_socket':
+                        normal+=point['normal_force_world_N'];friction+=point['friction_force_world_N']
+                record['normal_resultant_w']=normal.tolist();record['friction_resultant_w']=friction.tolist()
+                assert np.allclose(normal+friction,record['total_resultant_w'],atol=1e-5)
+            if record.get('actor_observation'):
+                assert len(record['actor_observation'])==17
+                force=record['delivered_force'] or [0.,0.,0.]
+                assert np.allclose(record['actor_observation'][12:15],np.clip(force,-100,100),atol=1e-6)
+        payload['rl_records']=records
+        ri=0
+        for row in aligned:
+            while ri+1<len(records) and records[ri+1]['sim_time_s']<=row['sim_time_s']+1e-9:ri+=1
+            record=records[ri];request=record.get('raw_action_xy',[0.,0.]);actor=record.get('actor_contact_force_w_N')
+            row.update(actor_input_valid=record['sample_valid'] and record['sample_fresh'] and record['episode_matches'],actor_input_age_s=record['sample_age_s'],actor_fz=actor[2] if actor else None,residual_ax=request[0],residual_ay=request[1],residual_x_mm=record['applied_world_xy_m'][0]*1000,residual_y_mm=record['applied_world_xy_m'][1]*1000)
+        payload['rl_catalog']=[dict(id=p.parent.name,label=p.parent.name.replace('_',' ')) for p in (ROOT/'datasets').glob('R*/replay.json')]
+        if ident not in [x['id'] for x in payload['rl_catalog']]:payload['rl_catalog'].append(dict(id=ident,label=ident.replace('_',' ')))
+        manifest['available_channels'].append('actual_residual_consumer')
     write(dest/'replay.json',payload);write(dest/'manifest.json',manifest);write(dest/'summary.json',summary)
     print('Imported',ident,len(metrics),len(contacts),'FK max mm',max(x['position_error_m'] for x in fk_checks)*1000)
     return manifest
