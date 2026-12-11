@@ -1,0 +1,68 @@
+{
+  "app": "DexManip Contact Dynamics Studio",
+  "version": "1.0.0",
+  "feature_release": "Live Instrumentation",
+  "sample_rates": {
+    "physics_hz": 120,
+    "control_hz": 60
+  },
+  "instrument_refresh": {
+    "needle_max_hz": 40,
+    "scope_target_hz": 30,
+    "clock": "existing playbackTime",
+    "force_interpolation": false
+  },
+  "experiments": [
+    {
+      "id": "E1_nominal",
+      "run_id": "E1_nominal_attempt2",
+      "control_steps": 1440,
+      "duration_s": 24.0,
+      "result": "success"
+    },
+    {
+      "id": "E2_withdrawal_failure",
+      "run_id": "E2_upward_failure",
+      "control_steps": 1321,
+      "duration_s": 22.016666666666666,
+      "result": "failure"
+    },
+    {
+      "id": "E3_sensor_fault",
+      "run_id": "E3_missing_stale",
+      "control_steps": 1440,
+      "duration_s": 24.0,
+      "result": "success"
+    }
+  ],
+  "checks": {
+    "browser_tests": 38,
+    "instrumentation_tests": 39,
+    "dataset_tests": 6,
+    "source_files_unchanged": 24,
+    "browser_errors": 0,
+    "frontend_external_requests": 0,
+    "data_validation": "PASS",
+    "browser_fk_max_error_mm": 0.0009405834125203746,
+    "instrumentation_layout_tests": 74,
+    "signed_area_checks": 11
+  },
+  "modes": [
+    "Live Scope",
+    "Analog Gauge",
+    "Full Trace",
+    "Mixed Instruments"
+  ],
+  "scientific_limitations": [
+    "Recorded Simulation — Replay; no running physical simulation",
+    "Official FR3 Actor and live skill backend remain Pending Integration; scientific integration remains PARTIAL",
+    "Team reference uses same-run video because complete joint trajectories are unavailable",
+    "Contact sensors are labelled Distal Channels; separate full-hand point-load channel includes proximal contact",
+    "Display ranges are adjustable UI ranges and do not change scoring"
+  ],
+  "timeline_alignment": {
+    "method": "Shared CSS grid; stage axis equals native thumb-center travel; timestamp-proportional segment offsets",
+    "checks": 24,
+    "max_boundary_error_px": 0.01482068508721568
+  }
+}

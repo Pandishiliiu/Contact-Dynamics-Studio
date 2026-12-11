@@ -1,0 +1,4 @@
+* text=auto
+frontend/vendor/** -whitespace
+*.png binary
+*.mp4 binary

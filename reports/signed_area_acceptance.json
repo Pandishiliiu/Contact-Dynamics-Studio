@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "Manual range zero boundary stays aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Positive area actually renders blue",
+      "status": "PASS"
+    },
+    {
+      "name": "Negative area actually renders red",
+      "status": "PASS"
+    },
+    {
+      "name": "Resize keeps zero boundary aligned",
+      "status": "PASS"
+    },
+    {
+      "name": "Rendered sample values unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Full Trace lines use zero-origin area fills",
+      "status": "PASS"
+    },
+    {
+      "name": "Mixed Torque/CV use their respective zero axes",
+      "status": "PASS"
+    },
+    {
+      "name": "Expanded history keeps zero-origin fill",
+      "status": "PASS"
+    },
+    {
+      "name": "Playback continues normally",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid samples remain gaps in the filled curve",
+      "status": "PASS"
+    },
+    {
+      "name": "No browser errors",
+      "status": "PASS"
+    }
+  ],
+  "pixels": {
+    "positive": [
+      195,
+      209,
+      219,
+      255
+    ],
+    "negative": [
+      183,
+      55,
+      50,
+      46
+    ],
+    "unchanged": true,
+    "aligned": true
+  },
+  "errors": []
+}

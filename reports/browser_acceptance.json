@@ -1,0 +1,209 @@
+{
+  "browser": "Installed Microsoft Edge / Playwright",
+  "viewports": [
+    "1920x1080",
+    "1366x768"
+  ],
+  "tests": [
+    {
+      "name": "E1 actual final depth and successful hold",
+      "status": "PASS"
+    },
+    {
+      "name": "Signed axial load retained",
+      "status": "PASS"
+    },
+    {
+      "name": "Keyboard single control step",
+      "status": "PASS"
+    },
+    {
+      "name": "Pause freezes global clock and state",
+      "status": "PASS"
+    },
+    {
+      "name": "2x playback is independent of sample rate",
+      "status": "PASS",
+      "advance_s": 2.162199999988089
+    },
+    {
+      "name": "Exact physical-step seek",
+      "status": "PASS"
+    },
+    {
+      "name": "Rolling window control",
+      "status": "PASS"
+    },
+    {
+      "name": "Five distal channel detail series",
+      "status": "PASS"
+    },
+    {
+      "name": "Chart click updates shared 3D clock",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual chart PNG download",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual source CSV download",
+      "status": "PASS"
+    },
+    {
+      "name": "Load balance uses 240 full physics samples",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual proximal normal and friction records",
+      "status": "PASS"
+    },
+    {
+      "name": "Real proximal link highlighted",
+      "status": "PASS"
+    },
+    {
+      "name": "E2 geometry failure uses actual scoring truth",
+      "status": "PASS"
+    },
+    {
+      "name": "E2 freezes at actual terminal depth",
+      "status": "PASS"
+    },
+    {
+      "name": "Stable-engagement false positive preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "Physical confirmation timestamp retained",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual consumer gate at 8.2",
+      "status": "PASS",
+      "action_step": 493,
+      "source_physics": 984
+    },
+    {
+      "name": "Actual consumer gate at 8.3",
+      "status": "PASS",
+      "action_step": 499,
+      "source_physics": 996
+    },
+    {
+      "name": "Actual consumer gate at 12.6",
+      "status": "PASS",
+      "action_step": 757,
+      "source_physics": 1512
+    },
+    {
+      "name": "Actual consumer gate at 12.8",
+      "status": "PASS",
+      "action_step": 769,
+      "source_physics": 1536
+    },
+    {
+      "name": "Missing is not physical zero",
+      "status": "PASS"
+    },
+    {
+      "name": "Inspector labels invalid as N/A",
+      "status": "PASS"
+    },
+    {
+      "name": "Diagnostic mode not actor inference",
+      "status": "PASS"
+    },
+    {
+      "name": "Harness playback decision appears",
+      "status": "PASS"
+    },
+    {
+      "name": "Unconfigured slots not fault",
+      "status": "PASS"
+    },
+    {
+      "name": "Comparison success continues after failure terminal",
+      "status": "PASS"
+    },
+    {
+      "name": "Team matched video uses same-run sources without invented joints",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual engineering report available",
+      "status": "PASS"
+    },
+    {
+      "name": "Historical KUKA label explicit",
+      "status": "PASS"
+    },
+    {
+      "name": "Original returns displayed",
+      "status": "PASS"
+    },
+    {
+      "name": "Failure demo automatically pauses at real recontact",
+      "status": "PASS"
+    },
+    {
+      "name": "Escape exits presentation",
+      "status": "PASS"
+    },
+    {
+      "name": "1366x768 no horizontal overflow and controls visible",
+      "status": "PASS"
+    },
+    {
+      "name": "No JavaScript errors",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "name": "No resource failures",
+      "status": "PASS",
+      "failed": []
+    },
+    {
+      "name": "Offline frontend resources local only",
+      "status": "PASS",
+      "external": []
+    }
+  ],
+  "scientific_boundaries": [
+    {
+      "time": 8.2,
+      "gate": false,
+      "valid": false,
+      "raw": 6.615001106148807,
+      "delivered": null
+    },
+    {
+      "time": 8.3,
+      "gate": true,
+      "valid": true,
+      "raw": 6.610267636580304,
+      "delivered": 6.610267636580304
+    },
+    {
+      "time": 12.6,
+      "gate": false,
+      "valid": false,
+      "raw": 6.522899887400104,
+      "delivered": null
+    },
+    {
+      "time": 12.8,
+      "gate": true,
+      "valid": true,
+      "raw": 6.528261011651105,
+      "delivered": 6.528261011651105
+    }
+  ],
+  "errors": [],
+  "failed": [],
+  "external": [],
+  "tested_url": "http://127.0.0.1:7866/",
+  "date": "2026-12-11T16:54:50.202Z",
+  "status": "PASS"
+}

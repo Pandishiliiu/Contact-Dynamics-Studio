@@ -1,0 +1,24 @@
+# Local configuration, recordings and model assets
+app_config.json
+.env
+.env.*
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+datasets/
+models/
+runs/
+*.log
+reports/service_instance.json
+reports/source_integrity.json
+reports/documentation.json
+reports/analysis_parameters.json
+reports/*_fk_validation.json
+reports/browser_fk_poses.json
+reports/browser_fk_validation.json
+reports/chart_export_test.png
+reports/csv_export_test.csv
+presentation/*.webm
+*.zip

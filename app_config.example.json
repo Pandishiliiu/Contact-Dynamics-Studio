@@ -1,0 +1,10 @@
+{
+  "name": "DexManip Contact Dynamics Studio",
+  "version": "1.0.0",
+  "host": "127.0.0.1",
+  "port": 7866,
+  "python": "C:/path/to/python.exe",
+  "repo": "C:/path/to/authorized/DexManip",
+  "runs": "C:/path/to/week6/runs",
+  "review": "C:/path/to/week6/GPT_REVIEW"
+}

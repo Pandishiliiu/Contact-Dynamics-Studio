@@ -1,0 +1,166 @@
+{
+  "status": "PASS",
+  "browser": "Installed Edge / Playwright",
+  "tests": [
+    {
+      "name": "F2 opens default 5-second Strip Chart",
+      "status": "PASS"
+    },
+    {
+      "name": "At replay start no future trace is visible",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual E1 playback progressively draws physical samples",
+      "status": "PASS"
+    },
+    {
+      "name": "F3/F4/F5 switches preserve ongoing playback and time",
+      "status": "PASS"
+    },
+    {
+      "name": "Paused instruments and robot share frozen clock",
+      "status": "PASS"
+    },
+    {
+      "name": "Mixed layout has 3 gauges and 3 scopes with channel-specific ranges",
+      "status": "PASS"
+    },
+    {
+      "name": "Mixed torque chart includes independent CV axis",
+      "status": "PASS"
+    },
+    {
+      "name": "Presentation defaults to Mixed Instruments",
+      "status": "PASS"
+    },
+    {
+      "name": "Six SVG mechanical gauges",
+      "status": "PASS"
+    },
+    {
+      "name": "Manual range keeps true value and remaps needle",
+      "status": "PASS"
+    },
+    {
+      "name": "Auto range contains recorded current and historical peaks",
+      "status": "PASS"
+    },
+    {
+      "name": "Signed force uses zero-centered bidirectional range",
+      "status": "PASS"
+    },
+    {
+      "name": "Independent per-channel gauge/scope/full trace choices",
+      "status": "PASS"
+    },
+    {
+      "name": "Gauge expands into full history without changing playback",
+      "status": "PASS"
+    },
+    {
+      "name": "Left hand selector shows five distal channels",
+      "status": "PASS"
+    },
+    {
+      "name": "Right hand selector shows five distal channels",
+      "status": "PASS"
+    },
+    {
+      "name": "Both hands preserve ten distinct distal channels",
+      "status": "PASS"
+    },
+    {
+      "name": "Backward seek rebuilds history and discards future points and peaks",
+      "status": "PASS"
+    },
+    {
+      "name": "Strip window 1 seconds contains only causal samples",
+      "status": "PASS"
+    },
+    {
+      "name": "Strip window 2 seconds contains only causal samples",
+      "status": "PASS"
+    },
+    {
+      "name": "Strip window 5 seconds contains only causal samples",
+      "status": "PASS"
+    },
+    {
+      "name": "Strip window 10 seconds contains only causal samples",
+      "status": "PASS"
+    },
+    {
+      "name": "Strip window 20 seconds contains only causal samples",
+      "status": "PASS"
+    },
+    {
+      "name": "Sweep wraps at fixed time boundary",
+      "status": "PASS"
+    },
+    {
+      "name": "Full History accumulates from origin without future samples",
+      "status": "PASS"
+    },
+    {
+      "name": "E1 real release is valid zero force",
+      "status": "PASS"
+    },
+    {
+      "name": "E2 proximal recontact contributes only to full-hand channel",
+      "status": "PASS"
+    },
+    {
+      "name": "E2 actually plays in instrument mode",
+      "status": "PASS"
+    },
+    {
+      "name": "E3 missing sample holds last valid needle and shows INVALID",
+      "status": "PASS"
+    },
+    {
+      "name": "E3 missing recovery displays actual valid sample",
+      "status": "PASS"
+    },
+    {
+      "name": "Float32 100 ms boundary matches recorded valid flag",
+      "status": "PASS"
+    },
+    {
+      "name": "E3 stale holds position with actual sample age",
+      "status": "PASS"
+    },
+    {
+      "name": "E3 stale recovery restores real reading",
+      "status": "PASS"
+    },
+    {
+      "name": "Unconfigured slot explicitly reads N/A",
+      "status": "PASS"
+    },
+    {
+      "name": "E3 actually plays in instrument mode",
+      "status": "PASS"
+    },
+    {
+      "name": "Editing input suppresses view shortcuts",
+      "status": "PASS"
+    },
+    {
+      "name": "Laptop instrumentation does not overflow viewport horizontally",
+      "status": "PASS"
+    },
+    {
+      "name": "Laptop lower scopes remain above finger bars with internal scrolling",
+      "status": "PASS"
+    },
+    {
+      "name": "No JavaScript errors",
+      "status": "PASS",
+      "errors": []
+    }
+  ],
+  "errors": [],
+  "source_samples": "120 Hz contact; 60 Hz control; unmodified replay clock",
+  "date": "2026-12-11T16:37:38.809Z"
+}

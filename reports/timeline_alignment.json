@@ -1,0 +1,271 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "E1_nominal",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "presentation": false,
+      "status": "PASS",
+      "max_boundary_error_px": 0.013020833333257542,
+      "drag_time_error_s": 0.01666666666669947
+    },
+    {
+      "id": "E1_nominal",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "presentation": true,
+      "status": "PASS",
+      "max_boundary_error_px": 0.013020833333257542,
+      "drag_time_error_s": 0.01666666666669947
+    },
+    {
+      "id": "E1_nominal",
+      "viewport": {
+        "width": 1600,
+        "height": 900
+      },
+      "presentation": false,
+      "status": "PASS",
+      "max_boundary_error_px": 0.013020833333371229,
+      "drag_time_error_s": 0.025000000000000355
+    },
+    {
+      "id": "E1_nominal",
+      "viewport": {
+        "width": 1600,
+        "height": 900
+      },
+      "presentation": true,
+      "status": "PASS",
+      "max_boundary_error_px": 0.013020833333371229,
+      "drag_time_error_s": 0.025000000000000355
+    },
+    {
+      "id": "E1_nominal",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "presentation": false,
+      "status": "PASS",
+      "max_boundary_error_px": 0.013020833333371229,
+      "drag_time_error_s": 0.025000000000000355
+    },
+    {
+      "id": "E1_nominal",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "presentation": true,
+      "status": "PASS",
+      "max_boundary_error_px": 0.013020833333371229,
+      "drag_time_error_s": 0.025000000000000355
+    },
+    {
+      "id": "E1_nominal",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "presentation": false,
+      "status": "PASS",
+      "max_boundary_error_px": 0.013020833333371229,
+      "drag_time_error_s": 0.041666666666699825
+    },
+    {
+      "id": "E1_nominal",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "presentation": true,
+      "status": "PASS",
+      "max_boundary_error_px": 0.013020833333371229,
+      "drag_time_error_s": 0.041666666666699825
+    },
+    {
+      "id": "E2_withdrawal_failure",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "presentation": false,
+      "status": "PASS",
+      "max_boundary_error_px": 0.01482068508721568,
+      "drag_time_error_s": 0.01666666666669947
+    },
+    {
+      "id": "E2_withdrawal_failure",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "presentation": true,
+      "status": "PASS",
+      "max_boundary_error_px": 0.01482068508721568,
+      "drag_time_error_s": 0.01666666666669947
+    },
+    {
+      "id": "E2_withdrawal_failure",
+      "viewport": {
+        "width": 1600,
+        "height": 900
+      },
+      "presentation": false,
+      "status": "PASS",
+      "max_boundary_error_px": 0.014335730507127664,
+      "drag_time_error_s": 0.025000000000000355
+    },
+    {
+      "id": "E2_withdrawal_failure",
+      "viewport": {
+        "width": 1600,
+        "height": 900
+      },
+      "presentation": true,
+      "status": "PASS",
+      "max_boundary_error_px": 0.014335730507127664,
+      "drag_time_error_s": 0.025000000000000355
+    },
+    {
+      "id": "E2_withdrawal_failure",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "presentation": false,
+      "status": "PASS",
+      "max_boundary_error_px": 0.008752838758596226,
+      "drag_time_error_s": 0.025000000000000355
+    },
+    {
+      "id": "E2_withdrawal_failure",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "presentation": true,
+      "status": "PASS",
+      "max_boundary_error_px": 0.008752838758596226,
+      "drag_time_error_s": 0.025000000000000355
+    },
+    {
+      "id": "E2_withdrawal_failure",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "presentation": false,
+      "status": "PASS",
+      "max_boundary_error_px": 0.014205620741904568,
+      "drag_time_error_s": 0.041666666666699825
+    },
+    {
+      "id": "E2_withdrawal_failure",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "presentation": true,
+      "status": "PASS",
+      "max_boundary_error_px": 0.014205620741904568,
+      "drag_time_error_s": 0.041666666666699825
+    },
+    {
+      "id": "E3_sensor_fault",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "presentation": false,
+      "status": "PASS",
+      "max_boundary_error_px": 0.013020833333257542,
+      "drag_time_error_s": 0.01666666666669947
+    },
+    {
+      "id": "E3_sensor_fault",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "presentation": true,
+      "status": "PASS",
+      "max_boundary_error_px": 0.013020833333257542,
+      "drag_time_error_s": 0.01666666666669947
+    },
+    {
+      "id": "E3_sensor_fault",
+      "viewport": {
+        "width": 1600,
+        "height": 900
+      },
+      "presentation": false,
+      "status": "PASS",
+      "max_boundary_error_px": 0.013020833333371229,
+      "drag_time_error_s": 0.025000000000000355
+    },
+    {
+      "id": "E3_sensor_fault",
+      "viewport": {
+        "width": 1600,
+        "height": 900
+      },
+      "presentation": true,
+      "status": "PASS",
+      "max_boundary_error_px": 0.013020833333371229,
+      "drag_time_error_s": 0.025000000000000355
+    },
+    {
+      "id": "E3_sensor_fault",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "presentation": false,
+      "status": "PASS",
+      "max_boundary_error_px": 0.013020833333371229,
+      "drag_time_error_s": 0.025000000000000355
+    },
+    {
+      "id": "E3_sensor_fault",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "presentation": true,
+      "status": "PASS",
+      "max_boundary_error_px": 0.013020833333371229,
+      "drag_time_error_s": 0.025000000000000355
+    },
+    {
+      "id": "E3_sensor_fault",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "presentation": false,
+      "status": "PASS",
+      "max_boundary_error_px": 0.013020833333371229,
+      "drag_time_error_s": 0.041666666666699825
+    },
+    {
+      "id": "E3_sensor_fault",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "presentation": true,
+      "status": "PASS",
+      "max_boundary_error_px": 0.013020833333371229,
+      "drag_time_error_s": 0.041666666666699825
+    }
+  ],
+  "exact_boundary_single_stage": "PASS",
+  "errors": []
+}

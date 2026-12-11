@@ -1,0 +1,1 @@
+export const DEMOS={1:{mode:'contact',id:'E1_nominal',time:0,camera:'overview'},2:{mode:'load',id:'E1_nominal',time:16.5,camera:'close'},3:{mode:'failure',id:'E2_withdrawal_failure',time:19,camera:'close',pause:'Full-hand Re-contact'},4:{mode:'phase',id:'E2_withdrawal_failure',time:20.4,camera:'close'},5:{mode:'validity',id:'E3_sensor_fault',time:7.9,camera:'close'}};

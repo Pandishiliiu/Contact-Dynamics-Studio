@@ -1,0 +1,15 @@
+{
+  "name": "contact-dynamics-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local recorded robot contact dynamics replay and instrumentation",
+  "scripts": {
+    "test:browser": "node tests/browser_acceptance.cjs",
+    "test:instruments": "node tests/instrumentation_acceptance.cjs",
+    "test:layout": "node tests/instrumentation_layout.cjs",
+    "test:timeline": "node tests/timeline_alignment.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
